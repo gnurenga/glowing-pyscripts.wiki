@@ -1,0 +1,8 @@
+Welcome to the glowing-pyscripts wiki!
+
+== Learning Twisted ==
+Main objective of this project is to learn twisted and write applciation using twisted.
+
+== Reference ==
+1. http://newcoder.io/networks/
+2. http://krondo.com/in-which-we-begin-at-the-beginning/
